@@ -1,6 +1,6 @@
 # Human-in-Loop Design
 
-AutoGen-TradingSystem is designed for **human oversight, not autonomous AI trading**. The system assists traders by providing validated signals, but humans make the final decisions.
+AutoTrader-AgentEdge is designed for **human oversight, not autonomous AI trading**. The system assists traders by providing validated signals, but humans make the final decisions.
 
 ## Core Philosophy
 

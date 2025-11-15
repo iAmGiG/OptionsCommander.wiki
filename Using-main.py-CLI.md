@@ -1,6 +1,6 @@
 # Using main.py CLI
 
-The `main.py` command-line interface is the primary way to interact with AutoGen-TradingSystem for paper trading operations.
+The `main.py` command-line interface is the primary way to interact with AutoTrader-AgentEdge for paper trading operations.
 
 ## Overview
 
@@ -181,7 +181,7 @@ Create `config/config.json`:
 
 ```bash
 # Make sure you're in the repo root
-cd /path/to/AutoGen-TradingSystem
+cd /path/to/AutoTrader-AgentEdge
 
 # Run with python explicitly
 python main.py test-voter

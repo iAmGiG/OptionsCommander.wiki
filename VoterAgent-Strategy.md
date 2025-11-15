@@ -1,6 +1,6 @@
 # VoterAgent Strategy
 
-The **VoterAgent** is the production-ready core of AutoGen-TradingSystem, using pure mathematical MACD+RSI voting to generate trading signals.
+The **VoterAgent** is the production-ready core of AutoTrader-AgentEdge, using pure mathematical MACD+RSI voting to generate trading signals.
 
 ## Overview
 

@@ -1,14 +1,29 @@
-# AutoGen-TradingSystem Wiki
+# AutoTrader Wiki
 
-Welcome to the **AutoGen-TradingSystem** wiki - a production-ready algorithmic trading platform built on Microsoft AutoGen 0.7.x framework.
+**Powered by AgentEdge - Autonomous AI agents seeking trading edge**
+
+Welcome to the **AutoTrader** wiki - a production-ready algorithmic trading platform featuring a multi-agent AI architecture.
+
+---
+
+## ⚠️ IMPORTANT DISCLAIMER
+
+**THIS SOFTWARE IS FOR EDUCATIONAL AND RESEARCH PURPOSES ONLY.**
+
+- **NOT FINANCIAL ADVICE**: This system does not provide financial, investment, or trading advice.
+- **USE AT YOUR OWN RISK**: Trading involves substantial risk of loss.
+- **NO WARRANTIES**: Provided "as-is" without guarantees of profitability.
+- **PAST PERFORMANCE ≠ FUTURE RESULTS**: Historical results do not guarantee future performance.
+
+---
 
 ## 🎯 Project Overview
 
-AutoGen-TradingSystem combines validated pure-math MACD+RSI strategies with human-in-loop oversight for paper/live trading via Alpaca Markets.
+AutoTrader combines validated pure-math MACD+RSI strategies with human-in-loop oversight for paper/live trading via Alpaca Markets.
 
 **Core Philosophy**: Pure mathematical indicators + human decision making > complex AI sentiment analysis
 
-## 📊 Current Status (October 2025)
+## 📊 Current Status (November 2025)
 
 ### ✅ Production Ready
 
@@ -17,12 +32,13 @@ AutoGen-TradingSystem combines validated pure-math MACD+RSI strategies with huma
 - **Alpaca Integration**: Paper trading operational, live trading ready
 - **Position Management**: Real-time tracking with broker-as-truth reconciliation
 - **Trading Cycle**: Cost-efficient daily routines (90% fewer API calls)
+- **Scheduler System**: Interactive CLI with background daemon support
 
 ### 🚧 In Development
 
 - **Multi-Agent System**: Scanner, Risk, Executor, Orchestrator agents
-- **Human-in-Loop CLI**: Trade approval interface (Issue #308)
 - **Event Bus**: Agent communication infrastructure
+- **OHLCV Entry Planning**: Intraday entry optimization (Issue #366)
 
 ## 🚀 Quick Start
 
@@ -30,40 +46,38 @@ AutoGen-TradingSystem combines validated pure-math MACD+RSI strategies with huma
 
 ```bash
 # Clone repository
-git clone https://github.com/iAmGiG/AutoGen-TradingSystem.git
-cd AutoGen-TradingSystem
+git clone https://github.com/iAmGiG/AutoTrader-AgentEdge.git
+cd AutoTrader-AgentEdge
 
 # Create environment
-conda create -n trading python=3.10
-conda activate trading
+conda create -n AutoTrader python=3.10
+conda activate AutoTrader
 pip install -e .
 ```
 
 ### Configuration
 
-Create `config/config.json`:
+Create `config/config.yaml`:
 
-```json
-{
-  "POLYGON_IO": "your_key_here",
-  "ALPHA_VANTAGE_KEY": "your_key_here",
-  "ALPACA_PAPER_API_KEY": "your_key_here",
-  "ALPACA_PAPER_SECRET": "your_key_here",
-  "ALPACA_ENDPOINT": "https://paper-api.alpaca.markets/v2"
-}
+```yaml
+POLYGON_IO: "your_key_here"
+ALPHA_VANTAGE_KEY: "your_key_here"
+ALPACA_PAPER_API_KEY: "your_key_here"
+ALPACA_PAPER_SECRET: "your_key_here"
+ALPACA_ENDPOINT: "https://paper-api.alpaca.markets/v2"
 ```
 
 ### First Trade
 
 ```bash
-# Test VoterAgent
-python main.py test-voter
+# Launch interactive CLI
+python main.py
 
-# Check positions
-python main.py check-positions
-
-# Run trading cycle
-python main.py paper-trade SPY
+# Interactive session:
+> buy 10 AAPL              # Execute trade
+> check my alerts          # Position alerts
+> show portfolio           # Account status
+> /schedule                # Scheduler management
 ```
 
 ## 📚 Wiki Pages
@@ -75,7 +89,7 @@ python main.py paper-trade SPY
 
 ### Core Concepts
 - **[VoterAgent Strategy](VoterAgent-Strategy)** - MACD+RSI voting system
-- **[Trading Architecture](Trading-Architecture)** - System design
+- **[AgentEdge Architecture](Trading-Architecture)** - Multi-agent system design
 - **[Human-in-Loop Design](Human-in-Loop-Design)** - Decision oversight
 
 ### User Guides
@@ -112,11 +126,22 @@ python main.py paper-trade SPY
 - **Position tracking** across system restarts
 - **Order lifecycle** management (bracket, stop, trailing)
 - **Market hours** awareness and handling
+- **Interactive scheduler** with background daemon
+
+## 🏗️ AgentEdge Architecture
+
+**Multi-Agent Trading System** built with Microsoft AutoGen framework:
+
+- **VoterAgent** - Production-ready MACD+RSI voting (0.856 Sharpe)
+- **ScannerAgent** - Market opportunity identification (in development)
+- **RiskAgent** - Portfolio risk management (in development)
+- **ExecutorAgent** - Trade execution (in development)
+- **TradingOrchestrator** - Multi-agent coordination (in development)
 
 ## 🔗 External Resources
 
-- **[GitHub Repository](https://github.com/iAmGiG/AutoGen-TradingSystem)**
-- **[Issue Tracker](https://github.com/iAmGiG/AutoGen-TradingSystem/issues)**
+- **[GitHub Repository](https://github.com/iAmGiG/AutoTrader-AgentEdge)**
+- **[Issue Tracker](https://github.com/iAmGiG/AutoTrader-AgentEdge/issues)**
 - **[Microsoft AutoGen Docs](https://microsoft.github.io/autogen/)**
 - **[Alpaca Markets API](https://alpaca.markets/docs/)**
 
@@ -128,5 +153,5 @@ python main.py paper-trade SPY
 
 ---
 
-*Last Updated: October 2025*
-*Status: VoterAgent Production-Ready | main.py Functional*
+*Last Updated: November 2025*
+*Status: VoterAgent Production-Ready (0.856 Sharpe) | Interactive CLI Operational*
